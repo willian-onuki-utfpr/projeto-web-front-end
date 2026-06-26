@@ -20,20 +20,80 @@
 
 <body>
 
-    <header>
-        <div class="logo">
-            <h1>Comércio Local</h1>
-        </div>
+<header>
 
-        <nav>
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#lojas">Lojas</a></li>
-                <li><a href="#contato">Contato</a></li>
-                <li><a href="cadastro.html">Cadastro</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div class="logo">
+        <h1>Comércio Local</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#lojas">Lojas</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+    </nav>
+
+    <div id="controles-acessibilidade">
+
+        <button
+            id="contraste-7-1-alternar"
+            aria-pressed="false"
+            data-contraste-nivel="7-1">
+            Contraste 7:1
+        </button>
+
+        <button
+            id="contraste-4-5-1-alternar"
+            aria-pressed="false"
+            data-contraste-nivel="4-5-1">
+            Contraste 4.5:1
+        </button>
+
+        <button
+            id="fonte-aumentar"
+            aria-label="Aumentar tamanho da fonte">
+            A+
+        </button>
+
+        <button
+            id="fonte-diminuir"
+            aria-label="Diminuir tamanho da fonte">
+            A-
+        </button>
+
+        <button
+            id="altura-linha-alternar"
+            aria-pressed="false">
+            Entrelinhas
+        </button>
+
+        <button
+            id="espacamento-paragrafo-alternar"
+            aria-pressed="false">
+            Parágrafos
+        </button>
+
+        <button
+            id="espacamento-letras-alternar"
+            aria-pressed="false">
+            Letras
+        </button>
+
+        <button
+            id="espacamento-palavras-alternar"
+            aria-pressed="false">
+            Palavras
+        </button>
+
+        <button id="botao-resetar">
+            Resetar
+        </button>
+
+    </div>
+
+</header>
 
     <main>
 
@@ -156,5 +216,6 @@
 
     </footer>
 
+<script src="acessibilidade.js"></script>
 </body>
 </html>

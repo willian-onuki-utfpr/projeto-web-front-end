@@ -4,10 +4,21 @@
     box-sizing: border-box;
 }
 
+:root{
+    --tamanho-fonte-base: 16px;
+    --escala-fonte-atual: 1;
+}
+
 body{
     font-family: 'Roboto', sans-serif;
     background-color: #f4f4f4;
     color: #333;
+
+    font-size:
+        calc(
+            var(--tamanho-fonte-base)
+            * var(--escala-fonte-atual)
+        );
 }
 
 header{
@@ -177,4 +188,205 @@ form button{
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+
+/* ========================================
+   CONTROLES DE ACESSIBILIDADE
+======================================== */
+
+#controles-acessibilidade{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+
+    margin-top:15px;
+}
+
+#controles-acessibilidade button{
+    padding:8px 10px;
+
+    border:none;
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:12px;
+
+    background:white;
+    color:#333;
+}
+
+#controles-acessibilidade button:hover{
+    opacity:0.9;
+}
+
+#controles-acessibilidade button[aria-pressed="true"]{
+    background:#dc3545;
+    color:white;
+}
+
+
+/* ========================================
+   CONTRASTE 7:1
+======================================== */
+
+.contraste-7-1{
+    background:#000 !important;
+    color:#ffff66 !important;
+}
+
+.contraste-7-1 header,
+.contraste-7-1 footer,
+.contraste-7-1 .card,
+.contraste-7-1 .loja,
+.contraste-7-1 .formulario,
+.contraste-7-1 .login{
+    background:#111 !important;
+    color:#ffff66 !important;
+}
+
+.contraste-7-1 .banner{
+    background:#111 !important;
+}
+
+.contraste-7-1 h1,
+.contraste-7-1 h2,
+.contraste-7-1 h3,
+.contraste-7-1 label{
+    color:white !important;
+}
+
+.contraste-7-1 a{
+    color:#00ffff !important;
+}
+
+.contraste-7-1 input,
+.contraste-7-1 textarea{
+    background:#000;
+    color:#ffff66;
+    border:1px solid #ffff66;
+}
+
+.contraste-7-1 button{
+    border:1px solid #ffff66;
+}
+
+
+/* ========================================
+   CONTRASTE 4.5:1
+======================================== */
+
+.contraste-4-5-1{
+    background:#000 !important;
+    color:white !important;
+}
+
+.contraste-4-5-1 header,
+.contraste-4-5-1 footer,
+.contraste-4-5-1 .card,
+.contraste-4-5-1 .loja,
+.contraste-4-5-1 .formulario,
+.contraste-4-5-1 .login{
+    background:#111 !important;
+    color:white !important;
+}
+
+.contraste-4-5-1 .banner{
+    background:#111 !important;
+}
+
+.contraste-4-5-1 h1,
+.contraste-4-5-1 h2,
+.contraste-4-5-1 h3,
+.contraste-4-5-1 label{
+    color:white !important;
+}
+
+.contraste-4-5-1 a{
+    color:#66ccff !important;
+}
+
+.contraste-4-5-1 input,
+.contraste-4-5-1 textarea{
+    background:#000;
+    color:white;
+    border:1px solid white;
+}
+
+.contraste-4-5-1 button{
+    border:1px solid white;
+}
+
+
+/* ========================================
+   ESPAÇAMENTO ENTRE LINHAS
+======================================== */
+
+.altura-linha-2{
+    line-height:2 !important;
+}
+
+
+/* ========================================
+   ESPAÇAMENTO ENTRE PARÁGRAFOS
+======================================== */
+
+.espacamento-paragrafo-2 p{
+    margin-bottom:2em !important;
+}
+
+.espacamento-paragrafo-2 li{
+    margin-bottom:1em !important;
+}
+
+.espacamento-paragrafo-2 label{
+    margin-bottom:1em !important;
+}
+
+
+/* ========================================
+   ESPAÇAMENTO ENTRE LETRAS
+======================================== */
+
+.espacamento-letras{
+    letter-spacing:0.12em !important;
+}
+
+
+/* ========================================
+   ESPAÇAMENTO ENTRE PALAVRAS
+======================================== */
+
+.espacamento-palavras{
+    word-spacing:0.16em !important;
+}
+
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .formulario,
+    .login{
+        width:95%;
+    }
+
+    .loja{
+        width:100%;
+        max-width:350px;
+    }
+
 }
