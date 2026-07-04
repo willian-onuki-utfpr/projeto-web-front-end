@@ -4,7 +4,7 @@ Projeto desenvolvido para a disciplina de **Programação Web Front-end**. Plata
 
 ## Demonstração
 
-<video src="apresentacao/demo.mp4" controls width="100%"></video>
+[![Clique para assistir a demonstração](apresentacao/thumbnail.png)](https://github.com/willian-onuki-utfpr/projeto-web-front-end/blob/main/apresentacao/demo.mp4)
 
 ## Funcionalidades
 
