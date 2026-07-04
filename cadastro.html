@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cadastro</title>
+    <title>Cadastro - Comércio Local</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,33 +15,116 @@
 
         <h1>Cadastro de Loja</h1>
 
-        <form action="login.html">
+        <form id="form-cadastro">
 
             <label for="nome">Nome da Loja</label>
-            <input type="text" id="nome" required>
+            <input
+                type="text"
+                id="nome"
+                name="nome"
+                required>
 
             <label for="responsavel">Responsável</label>
-            <input type="text" id="responsavel" required>
+            <input
+                type="text"
+                id="responsavel"
+                name="responsavel"
+                required>
 
             <label for="email">E-mail</label>
-            <input type="email" id="email" required>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required>
 
             <label for="telefone">Telefone</label>
-            <input type="tel" id="telefone" required>
+            <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                required>
 
             <label for="categoria">Categoria</label>
-            <input type="text" id="categoria" required>
+            <input
+                type="text"
+                id="categoria"
+                name="categoria"
+                required>
 
             <label for="descricao">Descrição da Loja</label>
-            <textarea id="descricao"></textarea>
+            <textarea
+                id="descricao"
+                name="descricao"></textarea>
 
-            <button type="submit">
-                Enviar Cadastro
-            </button>
+            <label for="imagem-arquivo">Imagem da Loja</label>
+            <img
+                id="preview-imagem-loja"
+                src=""
+                alt="Preview da imagem atual"
+                class="preview-imagem"
+                hidden>
+            <input
+                type="file"
+                id="imagem-arquivo"
+                name="imagem-arquivo"
+                accept="image/*">
+
+            <label for="link-contato">Link de Contato (opcional)</label>
+            <input
+                type="url"
+                id="link-contato"
+                name="link-contato"
+                placeholder="https://instagram.com/sua-loja">
+
+            <label for="texto-link">Texto do Link (opcional)</label>
+            <input
+                type="text"
+                id="texto-link"
+                name="texto-link"
+                placeholder="Instagram da Loja">
+
+            <div id="campos-senha">
+
+                <label for="senha">Senha</label>
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    required>
+
+                <label for="confirmar-senha">Confirmar Senha</label>
+                <input
+                    type="password"
+                    id="confirmar-senha"
+                    name="confirmar-senha"
+                    required>
+
+            </div>
+
+            <div
+                id="mensagem-cadastro"
+                class="mensagem"
+                role="alert"
+                aria-live="polite">
+            </div>
+
+            <button type="submit">Cadastrar Loja</button>
 
         </form>
 
+        <p class="login-link">
+            Já tem conta?
+            <a href="login.html">Fazer login</a>
+        </p>
+
     </main>
+
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/lojas.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/cadastro.js"></script>
 <script src="acessibilidade.js"></script>
 </body>
 </html>

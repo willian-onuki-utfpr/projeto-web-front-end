@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Login</title>
+    <title>Login - Comércio Local</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,18 +13,51 @@
 
     <main class="login">
 
-        <h1>Login Realizado</h1>
+        <h1>Login</h1>
 
-        <p>
-            Seu cadastro foi enviado com sucesso.
+        <form id="form-login">
+
+            <label for="login-email">E-mail</label>
+            <input
+                type="email"
+                id="login-email"
+                name="email"
+                required>
+
+            <label for="login-senha">Senha</label>
+            <input
+                type="password"
+                id="login-senha"
+                name="senha"
+                required>
+
+            <div
+                id="mensagem-login"
+                class="mensagem"
+                role="alert"
+                aria-live="polite">
+            </div>
+
+            <button type="submit">Entrar</button>
+
+        </form>
+
+        <p class="login-link">
+            Ainda não tem conta?
+            <a href="cadastro.html">Cadastre sua loja</a>
         </p>
 
-        <a href="index.html">
-            Voltar para página inicial
-        </a>
+        <p class="login-link">
+            <a href="index.html">← Voltar para a página inicial</a>
+        </p>
 
     </main>
 
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/lojas.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/login.js"></script>
 <script src="acessibilidade.js"></script>
 </body>
 </html>

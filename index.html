@@ -31,7 +31,6 @@
             <li><a href="#inicio">Início</a></li>
             <li><a href="#lojas">Lojas</a></li>
             <li><a href="#contato">Contato</a></li>
-            <li><a href="cadastro.html">Cadastro</a></li>
         </ul>
     </nav>
 
@@ -106,7 +105,7 @@
                 da comunidade.
             </p>
 
-            <a href="cadastro.html" class="botao">
+            <a href="cadastro.html" class="botao" id="btn-banner-acao">
                 Cadastre sua Loja
             </a>
         </section>
@@ -144,58 +143,21 @@
 
         <section class="lojas" id="lojas">
 
-            <h2>Lojas em Destaque</h2>
+            <h2>Lojas</h2>
 
-            <div class="container-lojas">
-
-                <article class="loja">
-
-                    <img src="imagens/loja1.jpg" alt="Grillo">
-
-                    <h3>Grillo</h3>
-
-                    <p>
-                      Revendedora oficial da Imaginarium.
-                    </p>
-
-                    <a href="https://instagram.com" target="_blank">
-                        Instagram da Loja
-                    </a>
-
-                </article>
-
-                <article class="loja">
-
-                    <img src="imagens/loja2.jpg" alt="Ótica central">
-
-                    <h3>Ótica Kimura</h3>
-
-                    <p>
-                      Unimos estilo, conforto e qualidade para cuidar da sua visão com excelência.
-                    </p>
-
-                    <a href="https://facebook.com" target="_blank">
-                        Facebook da Loja
-                    </a>
-
-                </article>
-
-                <article class="loja">
-
-                    <img src="imagens/loja3.jpg" alt="Lupo">
-
-                    <h3>Lupo</h3>
-
-                    <p>
-                      Uma das maiores fabricantes brasileiras de moda íntima, meias e moda esportiva
-                    </p>
-
-                    <a href="https://wa.me" target="_blank">
-                        WhatsApp da Loja
-                    </a>
-
-                </article>
-
+            <div class="carrossel-wrapper">
+                <button
+                    class="carrossel-btn carrossel-prev"
+                    aria-label="Ver lojas anteriores"
+                    hidden>&#8249;</button>
+                <div
+                    class="carrossel-trilha"
+                    id="carrossel-trilha"
+                    aria-label="Listagem de lojas"
+                    role="list"></div>
+                <button
+                    class="carrossel-btn carrossel-next"
+                    aria-label="Ver próximas lojas">&#8250;</button>
             </div>
 
         </section>
@@ -216,6 +178,11 @@
 
     </footer>
 
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/lojas.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/index.js"></script>
 <script src="acessibilidade.js"></script>
 </body>
 </html>

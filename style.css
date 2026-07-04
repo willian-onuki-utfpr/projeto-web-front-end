@@ -109,9 +109,66 @@ nav a{
     flex-wrap: wrap;
 }
 
+
+/* ========================================
+   CARROSSEL DE LOJAS
+======================================== */
+
+.carrossel-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.carrossel-trilha{
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    flex: 1;
+    padding: 10px 4px;
+}
+
+.carrossel-trilha::-webkit-scrollbar{
+    display: none;
+}
+
+.carrossel-btn{
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    font-size: 1.8em;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background-color 0.2s;
+}
+
+.carrossel-btn:hover{
+    background-color: #0b5ed7;
+}
+
+.carrossel-btn[hidden]{
+    display: none;
+}
+
+
 .loja{
     background-color: white;
     width: 300px;
+    flex-shrink: 0;
     border-radius: 10px;
     overflow: hidden;
     padding-bottom: 20px;
@@ -364,6 +421,483 @@ form button{
 
 
 /* ========================================
+   MENSAGENS DE FEEDBACK
+======================================== */
+
+.mensagem{
+    display: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.mensagem.sucesso{
+    display: block;
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+
+.mensagem.erro{
+    display: block;
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+}
+
+
+/* ========================================
+   AUTENTICAÇÃO — NAV E LINKS AUXILIARES
+======================================== */
+
+.btn-nav-sair{
+    background: none;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+    font-size: 1em;
+    font-family: inherit;
+}
+
+.btn-nav-sair:hover{
+    opacity: 0.8;
+}
+
+.login-link{
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.login-link a{
+    color: #0d6efd;
+}
+
+
+/* ========================================
+   HEADER SIMPLES (páginas secundárias)
+======================================== */
+
+.header-simples{
+    background-color: #0d6efd;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-simples .logo a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.header-simples nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.header-simples nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   CAMPOS DE ARQUIVO E PREVIEW
+======================================== */
+
+input[type="file"]{
+    padding: 6px 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+.preview-imagem{
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+
+/* ========================================
+   "VER LOJA" NOS CARDS DA LISTAGEM
+======================================== */
+
+.ver-loja-link{
+    display: inline-block;
+    padding: 10px 15px;
+    color: #198754;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.ver-loja-link:hover{
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   PÁGINA DA LOJA — DETALHES
+======================================== */
+
+.loja-detalhes-wrapper{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+#loja-detalhes{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.loja-detalhe-imagem{
+    width: 260px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.loja-detalhe-info{
+    flex: 1;
+    min-width: 200px;
+}
+
+.loja-detalhe-info h1{
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 8px;
+}
+
+.loja-detalhe-info p{
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.loja-detalhe-categoria{
+    font-size: 0.82em;
+    color: #888 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+
+/* ========================================
+   DROPDOWN DE NAVEGAÇÃO
+======================================== */
+
+.nav-dropdown{
+    position: relative;
+}
+
+.nav-dropdown-toggle{
+    background: none;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1em;
+    font-family: inherit;
+    padding: 0;
+}
+
+.nav-dropdown-toggle:hover{
+    opacity: 0.8;
+}
+
+.nav-dropdown-menu{
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px);
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+    list-style: none;
+    min-width: 190px;
+    overflow: hidden;
+    z-index: 200;
+}
+
+.nav-dropdown-menu.aberto{
+    display: block;
+}
+
+.nav-dropdown-menu li a,
+.nav-dropdown-menu li .dropdown-btn-sair{
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    color: #333;
+    text-decoration: none;
+    font-weight: normal;
+    font-size: 0.95em;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.nav-dropdown-menu li a:hover,
+.nav-dropdown-menu li .dropdown-btn-sair:hover{
+    background-color: #f0f4ff;
+    color: #0d6efd;
+}
+
+
+/* ========================================
+   MODAL
+======================================== */
+
+.modal-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-overlay[hidden]{
+    display: none;
+}
+
+.modal{
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    max-width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modal h2{
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 20px;
+}
+
+.modal-fechar{
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.6em;
+    cursor: pointer;
+    color: #666;
+    line-height: 1;
+    padding: 0;
+    margin: 0;
+}
+
+.modal-fechar:hover{
+    color: #333;
+}
+
+.modal-acoes{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   CAMPO DE PESQUISA
+======================================== */
+
+.campo-pesquisa{
+    margin-bottom: 20px;
+}
+
+.input-pesquisa{
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: inherit;
+}
+
+
+/* ========================================
+   TÍTULO DA SEÇÃO DE PRODUTOS (h1 no gerenciar)
+======================================== */
+
+.secao-produtos-titulo{
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6em;
+}
+
+
+/* ========================================
+   SEÇÃO DE PRODUTOS
+======================================== */
+
+.secao-produtos{
+    max-width: 900px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+}
+
+.secao-produtos-cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 20px;
+}
+
+.secao-produtos-cabecalho h2{
+    font-family: 'Poppins', sans-serif;
+}
+
+.sem-produtos{
+    text-align: center;
+    color: #888;
+    padding: 40px 0;
+}
+
+
+/* ========================================
+   FORMULÁRIO DE PRODUTO
+======================================== */
+
+.form-produto-container{
+    margin-bottom: 30px;
+}
+
+.form-produto-container h3{
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-produto-acoes{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.btn-secundario{
+    padding: 12px 20px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-family: inherit;
+}
+
+.btn-secundario:hover{
+    background-color: #5a6268;
+}
+
+
+/* ========================================
+   CARDS DE PRODUTO
+======================================== */
+
+.container-produtos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card-produto{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.card-produto > img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.produto-sem-imagem{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9ecef;
+    color: #adb5bd;
+    font-size: 2em;
+}
+
+.card-produto-body{
+    padding: 15px;
+}
+
+.card-produto-body h3{
+    margin-bottom: 5px;
+    font-size: 1em;
+}
+
+.card-produto-body p{
+    font-size: 0.88em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.produto-preco{
+    font-weight: bold;
+    color: #198754 !important;
+    font-size: 0.95em !important;
+}
+
+.card-produto-acoes{
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.btn-acao{
+    padding: 5px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.82em;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-acao:hover{
+    opacity: 0.85;
+}
+
+.btn-perigo{
+    background-color: #dc3545;
+}
+
+
+/* ========================================
    RESPONSIVIDADE
 ======================================== */
 
@@ -385,8 +919,27 @@ form button{
     }
 
     .loja{
-        width:100%;
-        max-width:350px;
+        width: 85vw;
+        max-width: 350px;
+        flex-shrink: 0;
+    }
+
+    #loja-detalhes{
+        flex-direction: column;
+    }
+
+    .loja-detalhe-imagem{
+        width: 100%;
+        height: 220px;
+    }
+
+    .card-produto{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .container-produtos{
+        justify-content: center;
     }
 
 }

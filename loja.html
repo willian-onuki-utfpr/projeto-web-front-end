@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Loja - Comércio Local</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Roboto&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header-simples">
+
+    <div class="logo">
+        <a href="index.html">Comércio Local</a>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">← Início</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="loja-detalhes-wrapper">
+        <div id="loja-detalhes"></div>
+    </section>
+
+    <section class="secao-produtos">
+
+        <div class="secao-produtos-cabecalho">
+            <h2>Produtos</h2>
+            <button id="btn-novo-produto" class="botao" hidden>
+                Cadastrar produto
+            </button>
+        </div>
+
+        <div id="form-produto-wrapper" hidden>
+            <div class="form-produto-container formulario">
+
+                <h3 id="form-produto-titulo">Cadastrar produto</h3>
+
+                <form id="form-produto">
+
+                    <label for="produto-nome">Nome</label>
+                    <input
+                        type="text"
+                        id="produto-nome"
+                        required>
+
+                    <label for="produto-descricao">Descrição</label>
+                    <textarea id="produto-descricao"></textarea>
+
+                    <label for="produto-preco">Preço (R$)</label>
+                    <input
+                        type="number"
+                        id="produto-preco"
+                        min="0"
+                        step="0.01"
+                        required>
+
+                    <label for="produto-imagem">Imagem (opcional)</label>
+                    <img
+                        id="preview-produto"
+                        src=""
+                        alt="Preview da imagem"
+                        class="preview-imagem"
+                        hidden>
+                    <input
+                        type="file"
+                        id="produto-imagem"
+                        accept="image/*">
+
+                    <div
+                        id="mensagem-produto"
+                        class="mensagem"
+                        role="alert"
+                        aria-live="polite">
+                    </div>
+
+                    <div class="form-produto-acoes">
+                        <button type="submit">Salvar produto</button>
+                        <button
+                            type="button"
+                            id="btn-cancelar-produto"
+                            class="btn-secundario">
+                            Cancelar
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+        <div class="container-produtos" id="container-produtos"></div>
+
+    </section>
+
+</main>
+
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/lojas.js"></script>
+<script src="js/produtos.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/loja-page.js"></script>
+<script src="acessibilidade.js"></script>
+</body>
+</html>
